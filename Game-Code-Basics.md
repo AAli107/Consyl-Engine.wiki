@@ -16,14 +16,14 @@ To Draw an ASCII Pixel, you’ll need to write down in between the curly bracket
 
 How to Add Player Input?
 You need to type in, inside the OnGameUpdate function an if statement, which is used to check for bools and functions. To make an if statement, you need to type “if()” and open and close curly brackets like this:
-_If ()_
-_{_
-	_// Code here_
-_}_
+`If ()
+{
+	// Code here
+}`
 
 Right now, there is no logic. So, you need to add between the parenthesis next to “if” your logic, if the logic is true, then execute the code between the curly brackets. So, we do this:
-`if (Keyboard.IsKeyPressed(Key.A))`
-`{`
-	`// Code here`
-`}`
+`if (Keyboard.IsKeyPressed(Key.A))
+{
+	// Code here
+}`
 This will check if you have pressed the A key. if you did the code will execute. If you add the DrawPixel() code from before inside the curly brackets, this will result when you run it to make the pixel only appear when you press A. Note that you can change Key.A to any key on the keyboard, like Key.B, Key.Shift, etc.
