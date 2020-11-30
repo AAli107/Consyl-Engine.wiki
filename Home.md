@@ -1,1 +1,1 @@
-Welcome to the Consyl-Engine wiki!
+Welcome to the Consyl Engine wiki!
