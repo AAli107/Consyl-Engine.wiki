@@ -1,5 +1,3 @@
-Welcome to the Consyl Engine wiki!
+All Info about the engine is inside the README.MD file displayed on the main page.
 
-The Sidebar has some pages you can click on so you find out more about.
-
-It's best to read the documentation on the main GitHub page inside the README.md section since it's updated and user-friendly.
+[Click here to be redirected to the README.MD documentation for Consyl Engine](https://github.com/AAli107/Consyl-Engine#readme)
